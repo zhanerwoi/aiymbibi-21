@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Housewife Times — Aiymbibi 21</title>
+<meta name="claude:search" content="A personal birthday website styled as an early-2000s luxury fashion magazine special issue. Visitors watch a short cinematic intro, then scroll through a magazine cover, profile, photo archive, a society-pages photo spread and a birthday letter, with Kazakh and English text. Burgundy, cream and deep green editorial look with serif headlines, like a lifestyle magazine birthday edition.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,800;0,900;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bur:#722D3B;--cr:#F5EFE5;--pk:#D8A9A7;--gr:#35483C;--br:#392D2B;--paper:#FBF7F0;--line:rgba(57,45,43,.18);
+--pf:'Playfair Display',Georgia,serif;--cg:'Cormorant Garamond',Georgia,serif;--in:'Inter',system-ui,sans-serif;--hand:'Caveat','Segoe Script',cursive}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px;color-scheme:light}
+body{margin:0;background:var(--cr);color:var(--br);font:17px/1.6 var(--cg);overflow-x:clip;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:90;opacity:.22;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .22 0 0 0 0 .17 0 0 0 0 .15 0 0 0 .35 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+img{display:block;max-width:100%}
+h1,h2,h3{font-family:var(--pf);font-weight:800;line-height:1.05;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.kick{font:600 12px/1.2 var(--in);letter-spacing:.22em;text-transform:uppercase;color:var(--bur)}
+.ph{border-bottom:1.5px dashed var(--pk);background:rgba(216,169,167,.14);padding:0 3px;font-style:italic}
+.rv{opacity:0;transform:translateY(28px);transition:opacity 1s ease,transform 1s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.sec{padding:clamp(70px,10vw,130px) 0;position:relative}
+.sechead{display:flex;align-items:baseline;gap:18px;border-top:2px solid var(--br);padding-top:14px;margin-bottom:clamp(30px,5vw,56px);flex-wrap:wrap}
+.sechead .no{font:italic 500 20px var(--pf);color:var(--bur)}
+.sechead .lab{font:600 11px var(--in);letter-spacing:.24em;text-transform:uppercase;margin-left:auto;opacity:.7}
+.big{font-size:clamp(40px,7.5vw,96px);letter-spacing:-.02em}
+[contenteditable=true]{outline:1.5px dashed var(--bur);outline-offset:3px;cursor:text}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<!-- ===================== INTRO: I AM BABY ===================== -->
+<style>
+#intro{position:fixed;inset:0;z-index:100;background:var(--cr);display:grid;place-items:center;overflow:hidden;transition:opacity 1.1s ease,visibility 1.1s}
+#intro.gone{opacity:0;visibility:hidden}
+#intro .stage{position:relative;width:min(92vw,980px);height:min(88vh,760px);display:grid;place-items:center}
+#intro .baby{position:absolute;width:min(62vw,340px);aspect-ratio:3/4;padding:12px 12px 46px;background:#fffdf8;box-shadow:0 30px 60px -20px rgba(57,45,43,.45);transform:rotate(-3deg) scale(.92);opacity:0;transition:opacity 1.6s ease,transform 2.2s cubic-bezier(.2,.7,.2,1),filter 1.2s}
+#intro .baby img{width:100%;height:100%;object-fit:cover;filter:sepia(.55) contrast(1.05) brightness(1.03) saturate(.8)}
+#intro .baby::after{content:"";position:absolute;inset:12px 12px 46px;background:repeating-linear-gradient(0deg,rgba(0,0,0,.05) 0 1px,transparent 1px 3px);animation:flick .18s steps(2) infinite;pointer-events:none}
+#intro .baby figcaption{position:absolute;bottom:10px;left:0;right:0;text-align:center;font:600 22px var(--hand);color:var(--bur)}
+@keyframes flick{50%{opacity:.5;transform:translateY(1px)}}
+#intro.s1 .baby{opacity:1;transform:rotate(-3deg) scale(1)}
+#intro.s4 .baby{transform:translateX(min(-22vw,-200px)) rotate(-6deg) scale(.8);opacity:.9}
+#intro .t{position:absolute;text-align:center;opacity:0;transition:opacity 1s ease,transform 1.2s ease;transform:translateY(14px);padding:0 16px;width:100%}
+#intro .t.on{opacity:1;transform:none}
+#intro .t.off{opacity:0;transform:translateY(-14px)}
+#t1{font:italic 400 clamp(26px,4.5vw,44px) var(--cg);bottom:7%}
+#t2{font:900 clamp(64px,15vw,190px)/.9 var(--pf);color:var(--bur);letter-spacing:-.03em;mix-blend-mode:multiply}
+#t3{font:italic 600 clamp(26px,5vw,58px) var(--pf);color:var(--gr);top:64%}
+#t4{font:italic 500 clamp(20px,3.2vw,30px)/1.45 var(--cg);top:14%}
+#t5{display:grid;gap:22px;justify-items:center}
+#t5 .m{font:600 11px var(--in);letter-spacing:.32em}
+#t5 h1{font-size:clamp(40px,8vw,92px);letter-spacing:-.02em}
+#t5 h1 span{display:block;font:italic 400 .42em var(--pf);color:var(--bur);letter-spacing:0;margin-top:8px}
+.btn{font:600 13px var(--in);letter-spacing:.18em;text-transform:uppercase;background:var(--bur);color:var(--cr);border:0;padding:17px 30px;cursor:pointer;transition:background .3s,transform .3s;min-height:44px}
+.btn:hover{background:var(--br);transform:translateY(-2px)}
+.btn:focus-visible,button:focus-visible{outline:2px solid var(--gr);outline-offset:3px}
+#skip{position:absolute;top:max(16px,env(safe-area-inset-top));right:16px;font:500 12px var(--in);letter-spacing:.16em;text-transform:uppercase;background:none;border:1px solid var(--line);color:var(--br);padding:12px 16px;cursor:pointer;min-height:44px}
+</style>
+<div id="intro" role="dialog" aria-label="Opening sequence">
+  <button id="skip">Өткізу →</button>
+  <div class="stage">
+    <figure class="baby" style="margin:0"><img data-photo="childhood" alt="Aiymbibi as a little girl in a white dress"><figcaption>I am baby</figcaption></figure>
+    <p class="t" id="t1">They said she would grow up…<br><span style="font-size:.7em">Ол өседі деген еді…</span></p>
+    <h2 class="t" id="t2">I AM BABY.</h2>
+    <p class="t" id="t3">but make it 21.</p>
+    <p class="t" id="t4">«Айымбибі, сен әлі де сол baby-сің.»<br><em>Just a little more iconic.</em></p>
+    <div class="t" id="t5">
+      <div class="m">THE HOUSEWIFE TIMES · SPECIAL EDITION</div>
+      <h1>AIYMBIBI<span>— the birthday issue —</span></h1>
+      <button class="btn" id="enter">Enter her world →</button>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== MASTHEAD BAR ===================== -->
+<style>
+.bar{border-bottom:1px solid var(--line);font:500 11px var(--in);letter-spacing:.18em;text-transform:uppercase}
+.bar .wrap{display:flex;justify-content:space-between;gap:12px;padding-block:12px;flex-wrap:wrap}
+</style>
+<div class="bar"><div class="wrap"><span>Vol. 21 · No. 1</span><span>Wisteria Lane · Алматы басылымы</span><span>Желтоқсан 2026 · Бағасы жоқ</span></div></div>
+
+<!-- ===================== 01 COVER ===================== -->
+<style>
+#cover{padding:clamp(24px,4vw,50px) 0 clamp(60px,8vw,100px)}
+.cv{position:relative;max-width:820px;margin:0 auto;aspect-ratio:3/4;background:var(--br);overflow:hidden;box-shadow:0 50px 90px -40px rgba(57,45,43,.6)}
+.cv>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;transform:scale(1.06);transition:transform 6s ease}
+.cv.in>img{transform:scale(1)}
+.cv::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(57,45,43,.25) 0,transparent 28%,transparent 55%,rgba(57,45,43,.78) 100%)}
+.cv .mast{position:absolute;top:3%;left:0;right:0;text-align:center;z-index:2;color:var(--cr)}
+.cv .mast small{font:600 clamp(8px,1.3vw,11px) var(--in);letter-spacing:.4em;display:block}
+.cv .mast b{display:block;font:900 clamp(34px,8.6vw,86px)/.9 var(--pf);letter-spacing:-.02em;margin-top:6px}
+.cv .mast i{font:italic 400 clamp(13px,2vw,19px) var(--pf);color:var(--pk)}
+.cv .lines{position:absolute;z-index:2;color:var(--cr);font-family:var(--pf)}
+.cv .l1{left:5%;top:30%;max-width:32%}
+.cv .l1 b{display:block;font:800 clamp(14px,2.6vw,26px)/1.05 var(--pf)}
+.cv .l1 span{font:italic 400 clamp(11px,1.6vw,15px)/1.3 var(--cg);display:block;margin-top:6px}
+.cv .l2{right:5%;top:46%;max-width:30%;text-align:right}
+.cv .l2 b{display:block;font:italic 600 clamp(14px,2.4vw,24px)/1.1 var(--pf);color:var(--pk)}
+.cv .l2 span{font:500 clamp(8px,1.2vw,11px) var(--in);letter-spacing:.2em;text-transform:uppercase}
+.cv .bot{left:5%;right:5%;bottom:4%}
+.cv .bot .num{font:900 clamp(70px,17vw,170px)/.78 var(--pf);color:var(--cr);float:left;margin-right:14px}
+.cv .bot h1{font-size:clamp(20px,4.4vw,44px);color:var(--cr);padding-top:4px}
+.cv .bot p{margin:8px 0 0;font:500 clamp(9px,1.4vw,12px) var(--in);letter-spacing:.2em;text-transform:uppercase;color:var(--pk)}
+.cv .sticker{position:absolute;z-index:3;right:5%;top:20%;width:clamp(66px,13vw,118px);aspect-ratio:1;border-radius:50%;background:var(--bur);color:var(--cr);display:grid;place-items:center;text-align:center;font:italic 600 clamp(10px,1.6vw,15px)/1.1 var(--pf);transform:rotate(12deg);padding:8px;box-shadow:0 8px 20px rgba(0,0,0,.3)}
+.cv .bar2{position:absolute;z-index:2;left:0;right:0;top:23.5%;display:none}
+.covernote{text-align:center;margin-top:22px;font:italic 400 18px var(--cg)}
+</style>
+<section id="cover">
+  <div class="wrap">
+    <div class="cv rv">
+      <img data-photo="cover" alt="Aiymbibi on the cover in a black dress">
+      <div class="mast"><small>THE BIRTHDAY ISSUE · AIYMBIBI SPECIAL</small><b>THE HOUSEWIFE TIMES</b><i>Wisteria Lane-дегі ең көп айтылатын қыз</i></div>
+      <div class="lines l1"><b>THE GIRL. THE MYTH. THE LEGEND.</b><span>Бір тұлға туралы 21 жылдық журналистік зерттеу</span></div>
+      <div class="sticker">Still baby,<br>but with responsi­bilities</div>
+      <div class="lines l2"><span>Exclusive</span><b>The world according to Aiymbibi</b></div>
+      <div class="lines bot"><span class="num">21</span><h1>YEARS OF BEING ICONIC.</h1><p>Still baby. Just level 21. · Әлі де baby, тек 21-деңгей</p></div>
+    </div>
+    <p class="covernote rv">— Мұқаба тақырыбы. Толық нөмірді оқу үшін төмен түс. —</p>
+  </div>
+</section>
+
+<!-- ===================== EDITOR'S NOTE ===================== -->
+<style>
+.ed{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,70px);align-items:center}
+.ed figure{margin:0;position:relative}
+.ed figure img{aspect-ratio:4/5;object-fit:cover;width:100%;filter:saturate(.85)}
+.ed figure>figcaption{font:500 12px var(--in);margin-top:8px;opacity:.7}
+.ed .inset{position:absolute;right:-14px;bottom:30px;width:38%;background:#fff;padding:6px 6px 0;transform:rotate(4deg);box-shadow:0 14px 30px -12px rgba(57,45,43,.55);cursor:zoom-in}.ed .inset img{aspect-ratio:3/4}.ed .inset figcaption{font:500 15px/1.1 var(--hand);opacity:1;margin:0;padding:5px 2px 7px}
+.ed .stamp{position:absolute;top:-14px;left:-10px;background:var(--gr);color:var(--cr);font:600 11px var(--in);letter-spacing:.2em;padding:8px 12px;text-transform:uppercase}
+.ed p{font-size:clamp(19px,2.1vw,23px);line-height:1.55;margin:0 0 16px}
+.ed p:first-of-type::first-letter{font:900 4.2em/.8 var(--pf);float:left;margin:6px 10px 0 0;color:var(--bur)}
+.sig{font:600 34px var(--hand);color:var(--bur)}
+@media(max-width:760px){.ed{grid-template-columns:1fr}}
+</style>
+<section class="sec" id="editor" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sechead"><span class="no">p. 02</span><h2 style="font-size:clamp(28px,4vw,44px)">Редактордан хат</h2><span class="lab">Editor's letter</span></div>
+    <div class="ed">
+      <figure class="rv"><span class="stamp">Бас редактор</span><img data-photo="editor" alt="The editor, zhanerwoi, waving at a dinner table" style="object-position:50% 45%"><figcaption>zhanerwoi, бас редактор. Дедлайндарға қол бұлғап тұр.</figcaption><div class="inset" data-zoom><img data-photo="editorDesk" alt="Lunch table with cake, rice and tea"><figcaption>Қағанаттағы қағанатымыз.</figcaption></div></figure>
+      <div class="rv">
+        <p data-edit="ed1">Әлем жыл сайын мыңдаған журнал шығарады. Ал биыл оған тек біреуі ғана керек болды. Бұл номер жиырма бірге толған, бірақ әлі күнге «baby» деген атқа жауап беретін аруымызға арналған. Және бұл екі факті оған керемет жарасады.</p>
+        <p data-edit="ed2">Мен бұл номерді түнде, шай мен ұйқысыз көзбен жинадым. Ішінде — сенің суреттерің, біздің архив, және әр бетте бір ғана ой: Айымбибі, сен — ерекше адамсың.</p>
+        <p data-edit="ed3">Асықпай оқы. Кейбір беттері күлкілі. Біреуі күлкілі емес — ең маңыздысы сол. Read slowly, baby. 💋</p>
+        <div class="sig">— Бас редактор, zhanerwoi</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 02 WOMAN OF THE YEAR ===================== -->
+<style>
+#woty{background:var(--bur);color:var(--cr)}
+#woty .sechead{border-color:var(--cr)}
+#woty .sechead .no,#woty .kick{color:var(--pk)}
+.wy{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,56px)}
+.wy .main{position:relative}
+.wy .main img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}
+.wy .main .cap{position:absolute;left:-1px;bottom:24px;background:var(--cr);color:var(--br);padding:10px 16px;font:italic 500 18px var(--pf);max-width:80%}
+.facts{border-top:1px solid rgba(245,239,229,.35);margin:28px 0}
+.facts div{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:12px;padding:14px 0;border-bottom:1px solid rgba(245,239,229,.35);align-items:baseline}
+.facts dt{font:600 11px var(--in);letter-spacing:.22em;text-transform:uppercase;color:var(--pk)}
+.facts dd{margin:0;font:italic 500 clamp(19px,2.2vw,24px)/1.25 var(--pf)}
+#woty .ph{background:rgba(245,239,229,.1);border-color:var(--pk)}
+.strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,2vw,22px);margin-top:clamp(30px,5vw,60px)}
+.strip figure{margin:0;cursor:zoom-in}
+.strip img{width:100%;aspect-ratio:3/4;object-fit:cover;transition:transform .6s ease,filter .6s}
+.strip figure:hover img{transform:translateY(-6px);filter:brightness(1.05)}
+.strip figcaption{font:italic 400 16px/1.3 var(--cg);margin-top:10px}
+.strip figcaption b{font:600 11px var(--in);letter-spacing:.2em;display:block;color:var(--pk);font-style:normal;margin-bottom:2px}
+@media(max-width:760px){.wy{grid-template-columns:1fr}.strip{grid-template-columns:1fr 1fr}.strip figure:last-child{grid-column:span 2}.strip figure:last-child img{aspect-ratio:4/3}}
+</style>
+<section class="sec" id="woty">
+  <div class="wrap">
+    <div class="sechead"><span class="no">p. 03</span><span class="kick">The Woman of the Year · Жыл аруы</span><span class="lab">Портрет</span></div>
+    <div class="wy">
+      <div class="main rv"><img data-photo="profileMain" alt="Aiymbibi in a black dress, looking away"><div class="cap">«Мен поза жасамаймын. Камера мені өзі табады.»</div></div>
+      <div class="rv">
+        <h2 class="big">WHO IS AIYMBIBI?</h2>
+        <p style="font-size:21px;margin-top:20px">Тіл мамандары оның есімін жылдар бойы зерттеді. Қорытынды бірауыздан шықты: <b>Aiymbibi</b> баяу айтылса — <em>«I am baby»</em>. Жиырма бір шырақтан кейін де бұл ғылыми факт өзгерген жоқ.</p>
+        <dl class="facts">
+          <div><dt>Жасы</dt><dd>21 <span style="font-size:.7em;opacity:.8">(ресми түрде)</span></dd></div>
+          <div><dt>Статусы</dt><dd>Мәңгі iconic</dd></div>
+          <div><dt>Мінезі</dt><dd>Комфортик</dd></div>
+          <div><dt>Ерекше талант</dt><dd>Айымбибі болу</dd></div>
+          <div><dt>Жұлдызы</dt><dd data-edit="f1"><span class="ph">зодиак белгісі</span></dd></div>
+          <div><dt>Сүйікті сусын</dt><dd data-edit="f2"><span class="ph">сүйікті сусыны</span></dd></div>
+          <div><dt>Жануар болса</dt><dd data-edit="f3"><span class="ph">қандай жануар болар еді</span></dd></div>
+        </dl>
+      </div>
+    </div>
+    <div class="strip">
+      <figure class="rv" data-zoom><img data-photo="profile2" alt="Aiymbibi at a café with cake"><figcaption><b>LOOK 01 · КАФЕ</b>Тоқыма свитер, шай, екі торт. Басымдықтарын білетін қыз.</figcaption></figure>
+      <figure class="rv" data-zoom><img data-photo="profile3" alt="Aiymbibi in a pink wig"><figcaption><b>LOOK 02 · PINK ERA</b>Ол жаңа образ сынап көрді. Образ оған ілесе алмай қалды.</figcaption></figure>
+      <figure class="rv" data-zoom><img data-photo="profile4" alt="Aiymbibi laughing in a Santa hat and sunglasses"><figcaption><b>LOOK 03 · ДЕМАЛЫС</b>Аяз ата қалпағы, күн көзілдірігі, түсіндірме — жоқ.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 03 PRIVATE ARCHIVE ===================== -->
+<style>
+#archive{background:var(--paper)}
+.arc{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(12px,2vw,26px);align-items:start}
+.ph-card{margin:0;background:#fff;padding:10px 10px 0;box-shadow:0 18px 40px -22px rgba(57,45,43,.5);position:relative;cursor:zoom-in;transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s}
+.ph-card:hover{transform:rotate(0) translateY(-6px)!important;box-shadow:0 28px 50px -22px rgba(57,45,43,.6);z-index:2}
+.ph-card img{width:100%;object-fit:cover}
+.ph-card figcaption{font:500 22px/1.15 var(--hand);color:var(--br);padding:10px 4px 12px}
+.tape{position:absolute;top:-12px;left:50%;width:90px;height:24px;background:rgba(216,169,167,.6);transform:translateX(-50%) rotate(-3deg)}
+.a1{grid-column:1/8;transform:rotate(-1.2deg)}.a1 img{aspect-ratio:16/10}
+.a2{grid-column:8/13;transform:rotate(1.8deg);margin-top:40px}.a2 img{aspect-ratio:3/4}
+.a3{grid-column:1/5;transform:rotate(1deg)}.a3 img{aspect-ratio:3/4}
+.quote{grid-column:5/9;align-self:center;text-align:center;padding:20px}
+.quote p{font:italic 500 clamp(24px,3vw,36px)/1.2 var(--pf);color:var(--bur);margin:0}
+.quote small{display:block;margin-top:12px;font:600 11px var(--in);letter-spacing:.22em;text-transform:uppercase}
+.a4{grid-column:9/13;transform:rotate(-2deg)}.a4 img{aspect-ratio:3/4}
+.a5{grid-column:1/7;transform:rotate(-.8deg)}.a5 img{aspect-ratio:3/2}
+.a6{grid-column:7/13;transform:rotate(1.2deg);margin-top:30px}.a6 img{aspect-ratio:3/2}
+.a7{grid-column:2/6;transform:rotate(2deg)}.a7 img{aspect-ratio:3/4}
+.a8{grid-column:6/12;transform:rotate(-1.4deg);margin-top:50px}.a8 img{aspect-ratio:16/10}
+.memo{grid-column:1/13;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:20px}
+.memo div{border-top:2px solid var(--br);padding-top:12px}
+.memo b{font:600 11px var(--in);letter-spacing:.22em;text-transform:uppercase;color:var(--bur)}
+.memo p{margin:6px 0 0;font-size:19px}
+@media(max-width:760px){.arc{grid-template-columns:repeat(2,minmax(0,1fr))}.arc>*{grid-column:span 2!important;margin-top:0!important}.a3,.a4{grid-column:span 1!important}.a3 figcaption,.a4 figcaption{font-size:18px}.memo{grid-template-columns:1fr}}
+</style>
+<section class="sec" id="archive">
+  <div class="wrap">
+    <div class="sechead"><span class="no">p. 06</span><span class="kick">Достық құжаттары</span><span class="lab">Құпия</span></div>
+    <h2 class="big rv" style="margin-bottom:12px">OUR PRIVATE ARCHIVE.</h2>
+    <p class="rv" style="font:italic 400 22px var(--cg);margin:0 0 clamp(40px,6vw,70px);max-width:640px">Some memories are too iconic to explain. Кейбір естеліктерді түсіндіру мүмкін емес. Суретті бас — құжат ашылады.</p>
+    <div class="arc">
+      <figure class="ph-card a1 rv" data-zoom><span class="tape"></span><img data-photo="duo1" alt="Two friends, close-up selfie under trees"><figcaption>Осы сәттерді ұмытпайықшы.</figcaption></figure>
+      <figure class="ph-card a2 rv" data-zoom><span class="tape"></span><img data-photo="duo2" alt="One friend fixing the other's necklace"><figcaption data-edit="c2">2 жыл бұрын.</figcaption></figure>
+      <figure class="ph-card a3 rv" data-zoom><span class="tape"></span><img data-photo="mirror" alt="Mirror selfie with cactus hat and flower sunglasses among plush toys"><figcaption>Сән апталығы: кактус нұсқасы.</figcaption></figure>
+      <div class="quote rv"><p>«Қызықты естеліктер»</p><small>— архив, 1-том</small></div>
+      <figure class="ph-card a4 rv" data-zoom><span class="tape"></span><img data-photo="wigs" alt="Five friends in colourful wigs in a mirror"><figcaption data-edit="c4">Ешкім сұрамаған, бірақ бәрі күткен girl band.</figcaption></figure>
+      <figure class="ph-card a5 rv" data-zoom><span class="tape"></span><img data-photo="duo3" alt="Two friends with pizza"><figcaption data-edit="c5">Пицца саммиті. Маңызды шешімдер қабылданды.</figcaption></figure>
+      <figure class="ph-card a6 rv" data-zoom><span class="tape"></span><img data-photo="trio" alt="Three friends at a food court"><figcaption>Фудкорт, кешкі 9, өкініш — нөл.</figcaption></figure>
+      <figure class="ph-card a7 rv" data-zoom><span class="tape"></span><img data-photo="classroom" alt="A lecture in a sunny classroom"><figcaption>Дәрістен репортаж: біз «тыңдап» отырдық.</figcaption></figure>
+      <figure class="ph-card a8 rv" data-zoom><span class="tape"></span><img data-photo="instax" alt="Instant photo of three friends"><figcaption data-edit="c8">Instax дәлелі. Іс жабылды.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SPREAD: NIGHTS OUT ===================== -->
+<style>
+#spread{background:var(--gr);color:var(--cr);padding:clamp(60px,9vw,110px) 0}
+.sp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(12px,2vw,24px)}
+.sp figure{margin:0;position:relative;overflow:hidden;cursor:zoom-in}
+.sp img{width:100%;height:100%;object-fit:cover;aspect-ratio:16/9;transition:transform 1.2s ease}
+.sp figure:hover img{transform:scale(1.04)}
+.sp figcaption{position:absolute;left:0;bottom:0;padding:14px 18px;background:linear-gradient(transparent,rgba(0,0,0,.6));width:100%;font:italic 500 19px var(--pf)}
+.sp .wide{grid-column:span 2}.sp .wide img{aspect-ratio:21/9}
+#spread h2{font-size:clamp(34px,6vw,72px);margin-bottom:8px}
+#spread .kick{color:var(--pk)}
+@media(max-width:760px){.sp{grid-template-columns:1fr}.sp .wide{grid-column:auto}.sp .wide img{aspect-ratio:16/9}}
+</style>
+<section id="spread">
+  <div class="wrap">
+    <span class="kick">Society pages · Қоғам беті</span>
+    <h2 class="rv">Қала оны көрді.</h2>
+    <p class="rv" style="font:italic 400 21px var(--cg);margin:0 0 36px;max-width:620px">Тілшілеріміз растайды: қай жерде жақсы кеш болса, ол сонда — және әрқашан кештің дрескодынан да әдемірек киінген.</p>
+    <div class="sp">
+      <figure class="wide rv" data-zoom><img data-photo="newyear1" alt="Six friends at a New Year photo wall"><figcaption>Жаңа жыл кеші. Дресс-код: басты кейіпкер.</figcaption></figure>
+      <figure class="rv" data-zoom><img data-photo="night" alt="Friends at night near flowers"><figcaption>Жазғы түндер, гүлді қабырғалар.</figcaption></figure>
+      <figure class="rv" data-zoom><img data-photo="dinner" alt="Four friends at a restaurant"><figcaption>Кешкі ас. Өсек. Десерт. Дәл осы ретпен.</figcaption></figure>
+      <figure class="wide rv" data-zoom><img data-photo="newyear2" alt="Seven friends at a New Year photo wall"><figcaption>Сол түн, құрам үлкейді. Бәрі осы нөмірге түскісі келді.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 06 LETTER ===================== -->
+<style>
+#letter{background:var(--paper)}
+.paper{max-width:760px;margin:0 auto;background:#fffdf8;padding:clamp(30px,6vw,80px) clamp(22px,6vw,76px);box-shadow:0 40px 80px -40px rgba(57,45,43,.45);position:relative;
+background-image:repeating-linear-gradient(transparent 0 37px,rgba(114,45,59,.07) 37px 38px)}
+.paper::before{content:"";position:absolute;left:clamp(14px,3vw,40px);top:0;bottom:0;width:1px;background:rgba(114,45,59,.25)}
+.paper h2{font-size:clamp(30px,5vw,52px);text-align:center;margin-bottom:6px}
+.paper .sub{text-align:center;font:italic 400 19px var(--cg);color:var(--bur);margin-bottom:40px}
+.paper p{font-size:clamp(19px,2.1vw,22px);line-height:1.72;margin:0 0 20px}
+.paper .dear{font:600 clamp(30px,4vw,40px) var(--hand);color:var(--bur);margin-bottom:18px}
+.paper .sg{text-align:right;font:600 clamp(28px,4vw,38px)/1.2 var(--hand);color:var(--bur);margin-top:34px}
+.wax{position:absolute;right:clamp(14px,4vw,40px);top:-26px;width:66px;height:66px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#94404f,var(--bur) 60%,#561f2b);color:var(--cr);display:grid;place-items:center;font:italic 700 22px var(--pf);box-shadow:0 6px 14px rgba(0,0,0,.3)}
+</style>
+<section class="sec" id="letter">
+  <div class="wrap">
+    <div class="sechead"><span class="no">p. 14</span><span class="kick">Нөмірдің жүрегі</span><span class="lab">Жеке · Өткізіп жіберме</span></div>
+    <article class="paper rv">
+      <span class="wax">A</span>
+      <h2>A little letter, with a lot of love.</h2><div style="text-align:center;font:italic 500 20px var(--pf);color:var(--gr)">Кішкентай хат, үлкен махаббатпен.</div>
+      <div class="sub">Айымбибіге, 21 жасқа толған күні</div>
+      <div class="dear">Айымбибі, жаным,</div>
+      <p data-edit="m1">21 жас, а сен I AM BABY болып жүрсің 😂</p>
+      <p data-edit="m2">Саған ең бірінші денсаулық, бақыт, крепкие нервы тілеймін. Қалаған нәрселеріңнің бәрі орындалып, алдыңнан тек жақсы мүмкіндіктер ашыла берсін. Әрқашан өзің қалағандай өмір сүріп, өзіңе ұнайтын нәрселермен айналысып, көп саяхаттап, әдемі жерлер көріп, көп күліп жүре беер!</p>
+      <p data-edit="m3">Өміріңде тек жақсы адамдар болсын. Жаныңда сені түсінетін, бағалайтын, қолдайтын адамдар көп болсын. Ешқашан өзіңнің ерекшелігіңді ұмытпа.</p>
+      <p data-edit="m4">Алда да бірге өткізетін қызық күндеріміз көп болсын. Бір күні осы фотоларға қарап отырып, еске алып күлетін кездеріміз әлі көп болсын.</p>
+      <p data-edit="m5">21 жасың керемет басталсын! Барлық армандарың орындалып, өмірің өзің ойлағаннан да әдемі болсын.</p>
+      <p data-edit="m6">Love you, baby! Stay iconic, stay happy and never change your vibe💋</p>
+      <div class="sg">With love,<br>zhanerwoi 💘</div>
+    </article>
+  </div>
+</section>
+
+<!-- ===================== 07 NEXT CHAPTER ===================== -->
+<style>
+#next{position:relative;min-height:100vh;display:grid;align-items:end;color:var(--cr);overflow:hidden;background:var(--br)}
+#next>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 35%;opacity:.62;transform:scale(1.1);transition:transform 8s ease}
+#next.in>img{transform:scale(1)}
+#next::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(57,45,43,.2),rgba(57,45,43,.4) 40%,rgba(57,45,43,.92))}
+#petals{position:absolute;inset:0;z-index:1;pointer-events:none;width:100%;height:100%}
+.nx{position:relative;z-index:2;padding:clamp(80px,12vw,140px) 0 clamp(50px,8vw,90px);text-align:center}
+.nx .l{font:italic 400 clamp(22px,3vw,32px)/1.4 var(--cg);margin:0 auto 6px;max-width:760px}
+.nx h2{font-size:clamp(46px,10vw,132px);letter-spacing:-.025em;margin:clamp(30px,5vw,50px) 0 18px}
+.nx h2 em{display:block;font:italic 400 .5em var(--pf);color:var(--pk)}
+.nx .kz{font:600 clamp(32px,5vw,52px) var(--hand);color:var(--pk)}
+.nx .stay{font:600 clamp(11px,1.4vw,13px) var(--in);letter-spacing:.3em;text-transform:uppercase;margin-top:20px}
+.nx .acts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:36px}
+.nx .acts .btn.ghost{background:transparent;border:1px solid var(--cr)}
+.wrd{display:inline-block;opacity:0;transform:translateY(.4em);transition:opacity .8s,transform .8s}
+#next.in .wrd{opacity:1;transform:none}
+</style>
+<section id="next">
+  <img data-photo="finale" alt="Four friends cheering at a concert">
+  <canvas id="petals"></canvas>
+  <div class="wrap nx">
+    <span class="kick" style="color:var(--pk)">p. 20 · Жаңа тарау</span>
+    <p class="l rv" style="margin-top:24px">«21 — это не финал. Это только начало новой главы.»</p>
+    <p class="l rv">«Алда әлі талай әдемі оқиғалар бар.»</p>
+    <h2 id="hb">HAPPY 21ST BIRTHDAY, <em>baby.</em></h2>
+    <div class="kz rv">Айымбибі, туған күніңмен!</div>
+    <div class="stay rv">Stay iconic · Stay unforgettable · Stay you<br><span style="letter-spacing:.12em;text-transform:none;font:italic 400 20px var(--cg)">Сол күйіңде қал — жарқын, ұмытылмас, өзің.</span></div>
+    <div class="acts rv"><button class="btn" id="cake">Тілек тіле 🕯</button><button class="btn ghost" id="replay">Интроны қайта көру</button></div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<style>
+footer{background:var(--cr);text-align:center;padding:60px 16px 110px;border-top:2px solid var(--br)}
+footer .m{font:900 clamp(26px,5vw,44px) var(--pf)}
+footer .c{font:500 12px var(--in);letter-spacing:.18em;text-transform:uppercase;opacity:.65;margin:10px 0 30px}
+footer .xo{font:600 clamp(40px,7vw,64px) var(--hand);color:var(--bur);display:inline-block;transform:rotate(-4deg)}
+footer .tip{font:400 13px var(--in);opacity:.6;margin-top:30px}
+</style>
+<footer>
+  <div class="m">THE HOUSEWIFE TIMES</div>
+  <div class="c">14 December 2026 · Махаббатпен тек бір данада басылды</div>
+  <div class="xo">ХО zhanerwoi💘</div>
+</footer>
+
+<!-- ===================== FLOATING UI ===================== -->
+<style>
+.dock{position:fixed;right:max(14px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom));z-index:60;display:flex;gap:8px;align-items:center;background:rgba(245,239,229,.92);backdrop-filter:blur(8px);border:1px solid var(--line);padding:6px;box-shadow:0 10px 30px -10px rgba(57,45,43,.35);transform:translateY(120px);transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.dock.show{transform:none}
+.dock button{width:44px;height:44px;border:0;background:transparent;color:var(--br);cursor:pointer;display:grid;place-items:center;font:600 16px var(--in)}
+.dock button:hover,.dock button.on{background:var(--bur);color:var(--cr)}
+.dock svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.7}
+.menu{position:fixed;right:max(14px,env(safe-area-inset-right));bottom:76px;z-index:60;background:var(--cr);border:1px solid var(--line);box-shadow:0 20px 40px -14px rgba(57,45,43,.4);padding:10px 0;min-width:240px;opacity:0;visibility:hidden;transform:translateY(10px);transition:.3s}
+.menu.open{opacity:1;visibility:visible;transform:none}
+.menu a{display:flex;gap:12px;align-items:baseline;padding:11px 20px;color:var(--br);text-decoration:none;font:500 17px var(--pf)}
+.menu a span{font:italic 400 13px var(--pf);color:var(--bur);width:34px}
+.menu a:hover,.menu a.act{background:rgba(216,169,167,.25)}
+.lb{position:fixed;inset:0;z-index:95;background:rgba(30,22,21,.92);display:grid;place-items:center;padding:20px;opacity:0;visibility:hidden;transition:.35s}
+.lb.open{opacity:1;visibility:visible}
+.lb figure{margin:0;max-width:min(1100px,94vw);text-align:center}
+.lb img{max-height:78vh;width:auto;margin:0 auto;box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.lb figcaption{color:var(--cr);font:italic 400 20px var(--cg);margin-top:14px}
+.lb button{position:absolute;background:none;border:1px solid rgba(245,239,229,.4);color:var(--cr);width:48px;height:48px;font:400 22px var(--in);cursor:pointer}
+.lb .x{top:16px;right:16px}.lb .pv{left:12px;top:50%}.lb .nx2{right:12px;top:50%}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%) translateY(20px);z-index:70;background:var(--br);color:var(--cr);font:500 14px var(--in);padding:12px 20px;opacity:0;transition:.4s;pointer-events:none;max-width:90vw;text-align:center}
+.toast.on{opacity:1;transform:translateX(-50%)}
+.wish{position:fixed;inset:0;z-index:96;display:grid;place-items:center;background:rgba(57,45,43,.9);opacity:0;visibility:hidden;transition:.5s;color:var(--cr);text-align:center;padding:20px}
+.wish.open{opacity:1;visibility:visible}
+.wish .flame{width:22px;height:40px;margin:0 auto 4px;background:radial-gradient(ellipse at 50% 70%,#fff4c2,#f3b24a 45%,transparent 70%);border-radius:50% 50% 45% 45%;animation:fl 1s ease-in-out infinite alternate;transition:opacity .6s}
+.wish .candle{width:16px;height:90px;margin:0 auto;background:repeating-linear-gradient(135deg,var(--cr) 0 8px,var(--pk) 8px 16px)}
+@keyframes fl{to{transform:scaleY(1.12) rotate(3deg)}}
+.wish p{font:italic 500 clamp(22px,3.5vw,32px) var(--pf);margin:26px 0 20px}
+</style>
+<div class="menu" id="menu" role="menu">
+  <a href="#cover"><span>01</span>Мұқаба</a>
+  <a href="#editor"><span>02</span>Редактордан</a>
+  <a href="#woty"><span>03</span>Жыл аруы</a>
+  <a href="#archive"><span>04</span>Біздің архив</a>
+  <a href="#spread"><span>05</span>Қала көрген кештер</a>
+  <a href="#letter"><span>06</span>Хат</a>
+  <a href="#next"><span>07</span>Жаңа тарау</a>
+</div>
+<div class="dock" id="dock">
+  <button id="mbtn" aria-label="Open contents" title="Contents"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
+  <button id="snd" aria-label="Play music" title="Music"><svg viewBox="0 0 24 24"><path d="M9 18V6l10-2v12"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="16" r="2"/></svg></button>
+  <button id="edt" aria-label="Edit text" title="Edit text">✎</button>
+  <button id="top" aria-label="Back to top" title="Back to top"><svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+</div>
+<div class="lb" id="lb" role="dialog" aria-label="Photo"><button class="x" aria-label="Close">×</button><button class="pv" aria-label="Previous">‹</button><figure><img alt=""><figcaption></figcaption></figure><button class="nx2" aria-label="Next">›</button></div>
+<div class="wish" id="wish"><div><div class="flame" id="flame"></div><div class="candle"></div><p id="wtext">Көзіңді жұмып, тілек тіле,<br>сосын шамды үрлеп сөндір.</p><button class="btn" id="blow">Үрлеу ✨</button></div></div>
+<div class="toast" id="toast"></div>
+
+<style>/* mobile fixes */
+html{overflow-x:clip}
+.nx{padding-inline:clamp(16px,4vw,40px)}
+@media(max-width:600px){
+.cv{aspect-ratio:9/14}
+.cv .mast{padding:0 12px}
+.cv .mast i{display:block;font-size:12px;margin-top:6px}
+.cv .sticker{top:auto;bottom:27%;right:4%;width:74px}
+.cv .l1{top:25%;max-width:44%}
+.cv .l2{top:auto;bottom:26%;left:5%;right:auto;text-align:left;max-width:52%}
+.cv .l2 b{font-size:17px}
+.cv .bot .num{font-size:72px;margin-right:10px}
+.cv .bot h1{font-size:20px}
+.ed .inset{right:8px;bottom:22px;width:40%}
+.facts div{grid-template-columns:minmax(0,7.5em) minmax(0,1fr)}
+.facts dd{font-size:19px}
+.paper{padding-top:54px}
+.wax{width:52px;height:52px;top:-20px;font-size:18px}
+.nx .stay span{letter-spacing:0!important}
+.lb .pv,.lb .nx2{top:auto;bottom:16px}
+}
+</style>
+<script>
+{
+/* ============ EDIT HERE: photo placement ============
+   Swap any file name to move a photo to another slot. */
+const PHOTOS={
+  childhood:'p20', cover:'p16', profileMain:'p17', profile2:'p05', profile3:'p10', profile4:'p19',
+  editor:'p21', editorDesk:'p02', duo1:'p03', duo2:'p06', duo3:'p15', mirror:'p04', wigs:'p09', trio:'p07',
+  classroom:'p01', instax:'p18', newyear1:'p13', newyear2:'p14', night:'p08', dinner:'p11', finale:'p12'
+};
+document.querySelectorAll('[data-photo]').forEach(im=>{
+  const k=PHOTOS[im.dataset.photo]; if(!k) return;
+  im.src='img/'+k+'.jpg';
+  if(im.dataset.photo!=='childhood'&&im.dataset.photo!=='cover'){im.loading='lazy'}
+  im.decoding='async';
+});
+
+/* ============ editable text (saved in this browser) ============ */
+const KEY='hwt-ayymbibi-v1';let saved={};
+try{saved=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+try{if(!localStorage.getItem(KEY+'-letter2')){['m1','m2','m3','m4','m5','m6'].forEach(k=>delete saved[k]);localStorage.setItem(KEY,JSON.stringify(saved));localStorage.setItem(KEY+'-letter2','1')}}catch(e){}
+function applySaved(el){const k=el.dataset.edit;if(k&&saved[k]!=null)el.innerHTML=saved[k]}
+document.querySelectorAll('[data-edit]').forEach(applySaved);
+const edt=document.getElementById('edt');
+edt.onclick=()=>{
+  const on=!document.body.classList.contains('editing');
+  document.body.classList.toggle('editing',on);edt.classList.toggle('on',on);
+  document.querySelectorAll('[data-edit]').forEach(el=>{el.contentEditable=on?'true':'false'});
+  toast(on?'Өңдеу режимі қосулы: пунктирлі мәтінді басып жаз. Сақтау үшін ✎ тағы бас.':'Сақталды ✓');
+  if(!on){document.querySelectorAll('[data-edit]').forEach(el=>{saved[el.dataset.edit]=el.innerHTML});try{localStorage.setItem(KEY,JSON.stringify(saved))}catch(e){}}
+};
+
+/* ============ intro sequence ============ */
+const intro=document.getElementById('intro'),T=id=>document.getElementById(id);
+let timers=[];
+function at(ms,f){timers.push(setTimeout(f,ms))}
+function runIntro(){
+  timers.forEach(clearTimeout);timers=[];
+  intro.className='';['t1','t2','t3','t4','t5'].forEach(i=>T(i).className='t');
+  document.body.style.overflow='hidden';
+  at(300,()=>intro.classList.add('s1'));
+  at(1500,()=>T('t1').classList.add('on'));
+  at(4300,()=>T('t1').classList.add('off'));
+  at(5000,()=>{intro.classList.add('s4');T('t2').classList.add('on')});
+  at(6400,()=>T('t3').classList.add('on'));
+  at(8600,()=>{T('t2').classList.add('off');T('t3').classList.add('off')});
+  at(9200,()=>T('t4').classList.add('on'));
+  at(12400,()=>T('t4').classList.add('off'));
+  at(13000,()=>{T('t5').classList.add('on')});
+}
+function closeIntro(){
+  timers.forEach(clearTimeout);intro.classList.add('gone');document.body.style.overflow='';
+  setTimeout(()=>dock.classList.add('show'),600);
+  window.scrollTo({top:0});
+}
+document.getElementById('skip').onclick=closeIntro;
+document.getElementById('enter').onclick=closeIntro;
+document.getElementById('replay').onclick=runIntro;
+addEventListener('keydown',e=>{if(e.key==='Escape'){if(!intro.classList.contains('gone'))closeIntro();lbClose();menu.classList.remove('open')}});
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(reduce){['t1','t2','t3','t4'].forEach(i=>T(i).style.display='none');intro.classList.add('s1');T('t5').classList.add('on');document.body.style.overflow='hidden'}else runIntro();
+
+/* ============ reveal on scroll ============ */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.rv,.cv').forEach(el=>io.observe(el));
+
+/* ============ dock + menu ============ */
+const dock=document.getElementById('dock'),menu=document.getElementById('menu');
+document.getElementById('mbtn').onclick=e=>{e.stopPropagation();menu.classList.toggle('open')};
+document.addEventListener('click',e=>{if(!menu.contains(e.target))menu.classList.remove('open')});
+menu.onclick=e=>{if(e.target.closest('a'))menu.classList.remove('open')};
+document.getElementById('top').onclick=()=>window.scrollTo({top:0,behavior:reduce?'auto':'smooth'});
+const secs=[...menu.querySelectorAll('a')].map(a=>document.querySelector(a.getAttribute('href')));
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){menu.querySelectorAll('a').forEach(a=>a.classList.toggle('act',a.getAttribute('href')==='#'+e.target.id))}}),{rootMargin:'-45% 0px -50% 0px'});
+secs.forEach(s=>s&&spy.observe(s));
+
+/* ============ lightbox ============ */
+const lb=document.getElementById('lb'),zs=[...document.querySelectorAll('[data-zoom]')];let li=0;
+function lbOpen(i){li=(i+zs.length)%zs.length;const f=zs[li];lb.querySelector('img').src=f.querySelector('img').src;lb.querySelector('img').alt=f.querySelector('img').alt;const c=f.querySelector('figcaption');lb.querySelector('figcaption').textContent=c?c.textContent:'';lb.classList.add('open')}
+function lbClose(){lb.classList.remove('open')}
+zs.forEach((f,i)=>f.addEventListener('click',()=>{if(!document.body.classList.contains('editing'))lbOpen(i)}));
+lb.querySelector('.x').onclick=lbClose;lb.querySelector('.pv').onclick=()=>lbOpen(li-1);lb.querySelector('.nx2').onclick=()=>lbOpen(li+1);
+lb.onclick=e=>{if(e.target===lb)lbClose()};
+addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='ArrowLeft')lbOpen(li-1);if(e.key==='ArrowRight')lbOpen(li+1)});
+
+/* ============ toast ============ */
+let tt;function toast(m){const t=document.getElementById('toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),3200)}
+
+/* ============ music: original music-box waltz, Web Audio, never autoplays ============ */
+let ac=null,master=null,playing=false,loopT=null;
+const N={C4:261.63,D4:293.66,E4:329.63,F4:349.23,G4:392,A4:440,B4:493.88,C5:523.25,D5:587.33,E5:659.25,F5:698.46,G5:783.99,A3:220,F3:174.61,G3:196,C3:130.81,E3:164.81,D3:146.83};
+const MEL=[['E5',1],['G5',.5],['E5',.5],['D5',1],['C5',2],['A4',1],['C5',1],['E5',1],['D5',3],
+ ['C5',1],['E5',.5],['D5',.5],['C5',1],['A4',2],['F4',1],['A4',1],['C5',1],['B4',3],
+ ['E5',1],['G5',.5],['E5',.5],['D5',1],['C5',2],['A4',1],['D5',1],['F5',1],['E5',2],['D5',1],['C5',3]];
+const BASS=['A3','C4','F3','G3','A3','F3','D3','E3','A3','C4','F3','G3'];
+function tone(f,t,d,v,type){const o=ac.createOscillator(),gn=ac.createGain();o.type=type||'triangle';o.frequency.value=f;gn.gain.setValueAtTime(0,t);gn.gain.linearRampToValueAtTime(v,t+.01);gn.gain.exponentialRampToValueAtTime(.0008,t+d);o.connect(gn).connect(master);o.start(t);o.stop(t+d+.05)}
+function phrase(){
+  if(!playing)return;const b=.42;let t=ac.currentTime+.1,s=0;
+  MEL.forEach(([n,l])=>{tone(N[n],t+s*b,Math.max(1.2,l*b*2.2),.16,'sine');tone(N[n]*2,t+s*b,.6,.025,'sine');s+=l});
+  BASS.forEach((n,i)=>{for(let k=0;k<3;k++){const f=N[n]*(k?2:1);tone(f,t+(i*3+k)*b,k?.5:1.2,k?.035:.07,'triangle')}});
+  loopT=setTimeout(phrase,(s*b+.8)*1000);
+}
+const snd=document.getElementById('snd');
+snd.onclick=async()=>{
+  try{
+    if(!ac){ac=new (window.AudioContext||window.webkitAudioContext)();master=ac.createGain();master.gain.value=.7;const dl=ac.createDelay();dl.delayTime.value=.32;const fb=ac.createGain();fb.gain.value=.25;master.connect(ac.destination);master.connect(dl);dl.connect(fb).connect(dl);dl.connect(ac.destination)}
+    if(ac.state==='suspended')await ac.resume();
+    playing=!playing;snd.classList.toggle('on',playing);snd.setAttribute('aria-label',playing?'Pause music':'Play music');
+    if(playing){phrase();toast('♪ Туған күн иесіне арналған музыкалық қорапша')}else{clearTimeout(loopT);master.gain.setTargetAtTime(0,ac.currentTime,.1);setTimeout(()=>{if(!playing&&master)master.gain.value=.7},500)}
+  }catch(e){toast('Music is not available in this browser')}
+};
+
+/* ============ finale: petals + words ============ */
+const hb=document.getElementById('hb');
+hb.innerHTML=hb.innerHTML.replace(/(HAPPY|21ST|BIRTHDAY,)/g,'<span class="wrd">$1</span>');
+hb.querySelectorAll('.wrd').forEach((w,i)=>w.style.transitionDelay=(.2+i*.25)+'s');
+const nx=document.getElementById('next'),cv=document.getElementById('petals'),cx=cv.getContext('2d');
+let P=[],run=false,raf;
+const cols=['#D8A9A7','#F5EFE5','#b98db5','#e9c7c3'];
+function size(){cv.width=nx.clientWidth*devicePixelRatio;cv.height=nx.clientHeight*devicePixelRatio}
+function mk(top){return{x:Math.random()*cv.width,y:top?-20:Math.random()*cv.height,r:(4+Math.random()*7)*devicePixelRatio,vy:(.4+Math.random()*.9)*devicePixelRatio,ph:Math.random()*6,c:cols[Math.random()*4|0],a:Math.random()*6}}
+function draw(){cx.clearRect(0,0,cv.width,cv.height);P.forEach(p=>{p.y+=p.vy;p.ph+=.02;p.a+=.02;p.x+=Math.sin(p.ph)*.6*devicePixelRatio;if(p.y>cv.height+20)Object.assign(p,mk(true));cx.save();cx.translate(p.x,p.y);cx.rotate(p.a);cx.globalAlpha=.75;cx.fillStyle=p.c;cx.beginPath();cx.ellipse(0,0,p.r,p.r*.55,0,0,7);cx.fill();cx.restore()});if(run)raf=requestAnimationFrame(draw)}
+function burst(){if(reduce)return;for(let i=0;i<60;i++)P.push(mk(true));if(P.length>160)P.splice(0,P.length-160)}
+const nio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){nx.classList.add('in');if(!reduce&&!run){run=true;size();if(!P.length)P=Array.from({length:45},()=>mk(false));draw()}}else{run=false;cancelAnimationFrame(raf)}}),{threshold:.15});
+nio.observe(nx);
+const nro=new ResizeObserver(()=>{if(run)size()});nro.observe(nx);
+
+/* ============ make a wish ============ */
+const wish=document.getElementById('wish');
+document.getElementById('cake').onclick=()=>{document.getElementById('flame').style.opacity=1;document.getElementById('wtext').innerHTML='Көзіңді жұмып, тілек тіле,<br>сосын шамды үрлеп сөндір.';document.getElementById('blow').style.display='';wish.classList.add('open')};
+document.getElementById('blow').onclick=()=>{document.getElementById('flame').style.opacity=0;document.getElementById('wtext').innerHTML='Тілек қабылданды. Орындалу мерзімі: осы жыл бойы.<br><span style="font-size:.8em;color:var(--pk)">Тілегенің орындалсын, baby 💘</span>';document.getElementById('blow').style.display='none';burst();setTimeout(()=>wish.classList.remove('open'),3600)};
+wish.onclick=e=>{if(e.target===wish)wish.classList.remove('open')};
+}
+</script>
+</body>
+</html>
